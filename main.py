@@ -8,9 +8,9 @@ no clock, no network, no randomness.
 import os
 
 LINE = (
-    "It works on my machine — uncommitted .env, 2023 test database, "
-    "me logged in as admin since March. I didn't ship an app; "
-    "I shipped a demo of my laptop."
+    "It works on my machine: uncommitted .env, 2023 test database, "
+    "node_modules older than the repo, admin session since March. "
+    "I didn't ship an app — I shipped a demo of my laptop."
 )
 
 assert 1 <= len(LINE) <= 200, "line must be 1-200 characters"
